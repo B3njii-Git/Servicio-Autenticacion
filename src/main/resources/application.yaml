@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: mc
+jwt:
+  secret: EstaEsUnaClaveSuperSeguraDe32Caracteres123!
